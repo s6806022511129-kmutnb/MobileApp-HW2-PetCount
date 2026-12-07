@@ -71,12 +71,12 @@ class _PetSelectionHomeState extends State<PetSelectionHome> {
             borderRadius: BorderRadius.circular(14),
             child: Image.asset(
               imageUrl,
-              height: 150,
+              height: 400,
               width: double.infinity,
               fit: BoxFit.cover,
               errorBuilder: (context, error, stackTrace) {
                 return Container(
-                  height: 150,
+                  height: 400,
                   color: Colors.grey.shade200,
                   alignment: Alignment.center,
                   child: Icon(
